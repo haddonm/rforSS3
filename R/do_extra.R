@@ -39,7 +39,7 @@
 #'     fishing mortality.      
 #'
 #' @returns nothing but it does generate an array of plots and tables inserted
-#'     into extradir
+#'     into extradir using do_extra
 #' @export
 #'
 #' @examples
