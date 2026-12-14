@@ -52,6 +52,7 @@ do_extra <- function(plotreport,extradir,analysis,store,verbose=TRUE,
    # plotreport=plotreport;extradir=extradir;analysis=analysis; store=store
    # verbose=TRUE; compare=NULL; paths=NULL;includeF=TRUE
    # trendline="vB";console=TRUE; compareanyway=TRUE;selxlim=NULL;targpt=0.5
+
   setuphtml(extradir)
   destination <- pathtopath(store,analysis)
   datfile <- pathtopath(destination,paste0(analysis,".dat"))

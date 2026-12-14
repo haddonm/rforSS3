@@ -768,8 +768,8 @@ projreceffects <- function(compscenes,fileout="temp.png",rundir="",legcex=1.25,
 plotageprops <- function(agecomp1,agecomp2=NULL,whichfleet=1,height=9,
                          comptype="Age",console=TRUE,rundir="",
                          scenarios=c(1,2)) {
-  #   agecomp1=ageprop1;  whichfleet <- 1; agecomp2=NULL; console=TRUE;rundir=""
-  #   scenarios=analysis; height=9; comptype="Age"
+  #   agecomp1=lenprop;  whichfleet <- 1; agecomp2=NULL; console=TRUE;rundir=""
+  #   scenarios=analysis; height=9; comptype="Len"
   namedims <- dimnames(agecomp1[[1]])
   fleetnames <- namedims[[4]]
   nfleet <- length(fleetnames)
@@ -1042,6 +1042,7 @@ plotselex <- function(plotreport,sex="Female",upbound=0,legendcex=1.1,
                       includesurvey=TRUE) {
   # plotreport=plotreport; sex="Female"; upbound=0; console=TRUE
   # legendcex=1.1;labelcex=1.5;rundir=extradir;selxlim=NULL;includesurvey=TRUE  
+
   sel <- plotreport$sizeselex
   pickL <- which(sel[,"Factor"] == "Lsel")
   sel <- sel[pickL,]
@@ -1072,8 +1073,8 @@ plotselex <- function(plotreport,sex="Female",upbound=0,legendcex=1.1,
   pickyrs <- which((uniqueyrs >= startyr) & (uniqueyrs <= endyr))
   yrs <- uniqueyrs[pickyrs]
   nyrs <- length(yrs)
-  yrs <- yrs[seq(1,nyrs,2)] # remove duplicates
-  nyrs <- length(yrs)
+  # yrs <- yrs[seq(1,nyrs,2)] # remove duplicates
+  # nyrs <- length(yrs)
   if (console) { filen="" } else {
     years <- paste0(yrs,"_",collapse="")
     txt <- paste0("selectivity_for_",years,"for_",sexname,".png")

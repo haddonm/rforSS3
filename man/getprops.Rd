@@ -24,5 +24,6 @@ aggregated proportions across years
 getprops gets proportions of agecomp or lencomp aggregated across years
 }
 \examples{
-print("Wait n example data")  # compbase=plotreport$lendbase; comptype="Len"
+print("Wait n example data") 
+# compbase=plotreport$lendbase;fleetnames=fleetnames;comptype="Len"
 }

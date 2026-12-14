@@ -903,7 +903,8 @@ getproduction <- function(destination) {
 #' @export
 #'
 #' @examples
-#' print("Wait n example data")  # compbase=plotreport$lendbase; comptype="Len"
+#' print("Wait n example data") 
+#' # compbase=plotreport$lendbase;fleetnames=fleetnames;comptype="Len"
 getprops <- function(compbase,fleetnames,comptype="Len") { 
   fleets <- unique(compbase[,"Fleet"])
   nfleet <- length(fleets)
@@ -911,7 +912,7 @@ getprops <- function(compbase,fleetnames,comptype="Len") {
   sex <- unique(compbase[,"Sex"])
   nsex <- length(sex)
   if (nsex > 1) sexes <- c("female","male") else sexes <- "mixed"
-  ages <- unique(compbase[,"Bin"])
+  ages <- sort(unique(compbase[,"Bin"]))
   nages <- length(ages)
   yrs <- unique(compbase[,"Yr"])
   nyr <- length(yrs)
